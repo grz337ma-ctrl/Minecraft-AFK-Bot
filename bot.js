@@ -285,7 +285,7 @@ function createBot() {
     }, 60000);
     readyTimer = setTimeout(() => {
       if (ended || bot !== currentBot || !currentBot.entity) return;
-      console.log(`✅ ${config.botUsername} is Ready!`);
+      console.log(`✅ ${config.Ahmedbot} is Ready!`);
     }, 3000);
 
     const now = Date.now();
